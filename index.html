@@ -4,15 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#222222" />
-    <title>Hunter Liles — Graphics, Systems &amp; Research</title>
+    <title>Hunter Liles</title>
     <meta
       name="description"
       content="Hunter Liles — pursuing a B.S. in Computer Science and a B.S. in Mathematical Sciences (Computational Sciences) at McNeese State University. With projects in SDF rendering, graphics software, and systems."
     />
-    <meta
-      property="og:title"
-      content="Hunter Liles — Graphics, Systems &amp; Research"
-    />
+    <meta property="og:title" content="Hunter Liles" />
     <meta
       property="og:description"
       content="Hunter Liles — pursuing a B.S. in Computer Science and a B.S. in Mathematical Sciences at McNeese State University. With projects in SDF rendering, graphics software, and systems."
@@ -23,46 +20,42 @@
     <meta property="og:site_name" content="Hunter Liles" />
     <meta
       property="og:image"
-      content="https://hunter-liles.com/assets/images/headshot.webp"
+      content="https://hunter-liles.com/images/headshot.webp"
     />
     <meta property="og:image:width" content="720" />
     <meta property="og:image:height" content="480" />
     <meta property="og:image:alt" content="Hunter Liles" />
 
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/vendor/terminal-0.7.5.min.css" />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="stylesheet" href="assets/css/blog.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="css/terminal-0.7.5.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/blog.css" />
 
-    <script src="assets/js/script.js" defer></script>
-    <script src="assets/js/blog.js" defer></script>
-    <script src="assets/js/background.js" defer></script>
+    <script src="js/background.js" defer></script>
   </head>
   <body class="terminal">
     <canvas id="background"></canvas>
 
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="container">
-      <header class="terminal-nav site-header">
-        <a
-          class="wordmark"
-          href="#top"
-          aria-label="hl — Hunter Liles, back to top"
-          >hl<span aria-hidden="true">_</span></a
-        >
-        <nav class="terminal-menu" aria-label="Main navigation">
+      <header id="top" class="terminal-nav site-header">
+        <div id="contact" class="header-contact">
+          <a href="mailto:contact@hunter-liles.com">contact@hunter-liles.com</a>
+          <span class="small muted">
+            Built with <a href="https://terminalcss.xyz/">Terminal.css</a>
+          </span>
+        </div>
+        <nav class="terminal-menu">
           <ul>
             <li><a href="#work">Work</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
       </header>
       <main id="main">
-        <section class="intro" id="top" aria-labelledby="identity">
-          <p class="eyebrow">GRAPHICS / SYSTEMS / RESEARCH</p>
+        <section class="intro">
           <h1 id="identity">Hunter Liles<span class="accent">.</span></h1>
           <p class="degree">
             B.S. Computer Science, General Concentration<br />
@@ -71,38 +64,25 @@
               >McNeese State University</span
             >
           </p>
-          <p class="positioning">
-            Computer graphics is my niche, but I will go anywhere a problem
-            takes me.
-          </p>
-          <div class="link-row" role="group" aria-label="Professional links">
-            <a
-              class="btn btn-primary btn-small"
-              href="assets/documents/resume.pdf"
-              >Resume <span aria-hidden="true">↗</span></a
+          <div class="link-row">
+            <a class="btn btn-primary btn-small" href="resume.pdf"
+              >Resume <span>↗</span></a
             >
-            <a href="https://github.com/HunterLiles"
-              >GitHub <span aria-hidden="true">↗</span></a
-            >
+            <a href="https://github.com/HunterLiles">GitHub <span>↗</span></a>
             <a href="https://www.linkedin.com/in/hunter-liles/"
-              >LinkedIn <span aria-hidden="true">↗</span></a
-            >
-            <a href="mailto:contact@hunter-liles.com"
-              >Email <span aria-hidden="true">↗</span></a
+              >LinkedIn <span>↗</span></a
             >
           </div>
         </section>
 
-        <section id="work" class="section" aria-labelledby="work-heading">
+        <section id="work" class="section">
           <div class="section-heading">
             <h2 id="work-heading">
-              <span class="section-index">01 /</span> Selected work
+              <span class="section-index">01 /</span> Projects
             </h2>
-            <span class="muted small">MATHEMATICS → WORKING SOFTWARE</span>
           </div>
-          <article class="featured" aria-labelledby="sdf-heading">
+          <article class="featured">
             <div class="project-heading">
-              <p class="eyebrow">RENDERING RESEARCH</p>
               <span class="status">In progress</span>
             </div>
             <h3 id="sdf-heading">Signed Distance Field Research</h3>
@@ -141,16 +121,13 @@
                 <a
                   class="project-link"
                   href="https://github.com/daneboyd20001/SRPLightingEngine"
-                  >Explore the shared research repository
-                  <span aria-hidden="true">↗</span></a
+                  >Explore the shared research repository <span>↗</span></a
                 >
               </div>
               <figure class="project-media">
-                <a
-                  href="assets/images/sdf-gyroid.webp"
-                  aria-label="View full-size SDF gyroid screenshot"
+                <a href="images/sdf-gyroid.webp"
                   ><img
-                    src="assets/images/sdf-gyroid.webp"
+                    src="images/sdf-gyroid.webp"
                     width="1272"
                     height="703"
                     loading="lazy"
@@ -164,7 +141,7 @@
               <summary>View another render</summary>
               <figure>
                 <img
-                  src="assets/images/sdf-surface.webp"
+                  src="images/sdf-surface.webp"
                   width="1273"
                   height="699"
                   loading="lazy"
@@ -180,9 +157,8 @@
           </article>
 
           <div class="project-grid">
-            <article aria-labelledby="blossom-heading">
+            <article>
               <div class="project-heading">
-                <p class="eyebrow">GRAPHICS SOFTWARE</p>
                 <span class="status">In progress</span>
               </div>
               <h3 id="blossom-heading">Blossom</h3>
@@ -194,7 +170,7 @@
               </p>
               <figure class="project-media">
                 <img
-                  src="assets/images/blossom-scene-view.webp"
+                  src="images/blossom-scene-view.webp"
                   width="1280"
                   height="720"
                   loading="lazy"
@@ -222,13 +198,11 @@
               <a
                 class="project-link"
                 href="https://github.com/HunterLiles/blossom/tree/Vulkan"
-                >Explore the Blossom repository
-                <span aria-hidden="true">↗</span></a
+                >Explore the Blossom repository <span>↗</span></a
               >
             </article>
-            <article aria-labelledby="terminal-renderer-heading">
+            <article>
               <div class="project-heading">
-                <p class="eyebrow">TERMINAL GRAPHICS</p>
                 <span class="status">In progress</span>
               </div>
               <h3 id="terminal-renderer-heading">3D Terminal Renderer</h3>
@@ -239,7 +213,7 @@
               </p>
               <figure class="project-media">
                 <img
-                  src="assets/images/terminal-renderer-displaced-sphere.gif"
+                  src="images/terminal-renderer-displaced-sphere.gif"
                   width="992"
                   height="656"
                   loading="lazy"
@@ -271,44 +245,40 @@
               <a
                 class="project-link"
                 href="https://github.com/HunterLiles/terminal-renderer"
-                >Explore the repository <span aria-hidden="true">↗</span></a
+                >Explore the repository <span>↗</span></a
               >
             </article>
           </div>
         </section>
 
-        <section id="writing" class="section" aria-labelledby="writing-heading">
+        <section id="writing" class="section">
           <div class="section-heading">
             <h2 id="writing-heading">
-              <span class="section-index">02 /</span> Recent write-ups
+              <span class="section-index">02 /</span> Recent posts
             </h2>
-            <span class="muted small">FROM THE BLOG</span>
           </div>
-          <p id="writing-status" role="status" class="muted small">
-            Loading posts…
-          </p>
-          <div
-            class="writing-list"
-            id="writing-list"
-            data-limit="3"
-            aria-busy="true"
-          ></div>
+          <div>
+            <!-- posts:start -->
+            <article class="writing-card">
+              <p class="writing-meta">
+                <time datetime="2026-09-21">September 21, 2026</time>
+              </p>
+              <div>
+                <h3>
+                  <a href="blog/framebuffers.html">What Are Framebuffers?</a>
+                </h3>
+                <p class="writing-excerpt">Exploring what a framebuffer is</p>
+                <p class="technologies">Computer Graphics</p>
+              </div>
+            </article>
+            <!-- posts:end -->
+          </div>
           <a class="project-link" href="blog.html"
-            >View all write-ups <span aria-hidden="true">↗</span></a
-          >
-          <noscript
-            ><p>
-              Enable JavaScript to view recent write-ups, or
-              <a href="blog.html">visit the blog directly</a>.
-            </p></noscript
+            >View all posts <span>↗</span></a
           >
         </section>
 
-        <section
-          id="experience"
-          class="section"
-          aria-labelledby="experience-heading"
-        >
+        <section id="experience" class="section">
           <div class="section-heading">
             <h2 id="experience-heading">
               <span class="section-index">03 /</span> Research &amp; experience
@@ -356,7 +326,7 @@
           </div>
         </section>
 
-        <section class="section" aria-labelledby="education-heading">
+        <section class="section">
           <div class="section-heading">
             <h2 id="education-heading">
               <span class="section-index">04 /</span> Education &amp; technical
@@ -391,38 +361,30 @@
           </div>
         </section>
 
-        <section id="about" class="section" aria-labelledby="about-heading">
+        <section id="about" class="section">
           <div class="section-heading">
             <h2 id="about-heading">
-              <span class="section-index">05 /</span> Beyond the projects
+              <span class="section-index">05 /</span> About me
             </h2>
           </div>
           <div class="about-grid">
             <div>
-              <h3>A little about me</h3>
-              <a
-                class="portrait"
-                href="assets/images/headshot.webp"
-                aria-label="View Hunter Liles’s photograph"
+              <a class="portrait" href="images/headshot.webp"
                 ><img
-                  src="assets/images/headshot.webp"
+                  src="images/headshot.webp"
                   width="720"
                   height="480"
                   loading="lazy"
                   decoding="async"
                   alt="Hunter Liles" /><img
                   class="portrait-ascii"
-                  src="assets/images/headshot-ascii.webp"
+                  src="images/headshot-ascii.webp"
                   width="720"
                   height="402"
                   loading="lazy"
                   decoding="async"
                   alt=""
-                  aria-hidden="true"
               /></a>
-              <p class="small muted portrait-hint">
-                Hover or focus to meet the man behind the pixels.
-              </p>
               <p class="muted">
                 When I'm not at my computer learning about programming and
                 graphics, you'll usually find me playing golf or running around
@@ -438,17 +400,20 @@
             <div>
               <h3>Background Shader</h3>
               <p class="muted">
-                The shader you see in the background is made in WebGL using
-                GLSL. I defined a plane and put a displacement of cos(t) +
-                sin(t) on it to make it into waves. I only take the height
-                values of this wave and then normalize it. I normalize the
-                height values and map them to an array of ASCII glyphs,
-                represented as 5×5 bitmaps. The fragment shader renders these
-                characters to produce the effect you see in the background. I
-                track the mouse position to add a smoothstep back to the height
-                downward to make the animation feel more alive.
+                The background is rendered using a WebGL 2 fragment shader
+                written in GLSL. The screen is divided into 8×12 pixel cells,
+                and each cell samples a combination of two scales of
+                interpolated value noise. Stretching the noise horizontally
+                creates short clusters of characters, while time moves the
+                pattern to the right and a sine function adds slight vertical
+                motion.
               </p>
-              <p>Below you can see the code that made it happen.</p>
+              <p class="muted">
+                The resulting noise value selects an ASCII character from a set
+                of 5×5 bitmaps stored as unsigned integers. The shader uses
+                bitwise operations to draw each character directly, without
+                requiring a font texture.
+              </p>
               <details class="shader-details">
                 <summary>Background source</summary>
                 <pre class="shader-code"><code id="shader-source"></code></pre>
@@ -460,25 +425,7 @@
           </div>
         </section>
       </main>
-      <footer id="contact" class="site-footer">
-        <div>
-          <p class="eyebrow">LET’S TALK</p>
-          <h2>Have an interesting problem?</h2>
-          <a class="email-link" href="mailto:contact@hunter-liles.com"
-            >contact@hunter-liles.com <span aria-hidden="true">↗</span></a
-          >
-        </div>
-        <div class="footer-links">
-          <a href="https://github.com/HunterLiles">GitHub ↗</a
-          ><a href="https://www.linkedin.com/in/hunter-liles/">LinkedIn ↗</a
-          ><a href="assets/documents/resume.pdf">Resume ↗</a
-          ><a href="blog.html">Blog</a><a href="#top">Back to top ↑</a>
-        </div>
-        <p class="small muted footer-note">
-          Hunter Liles · Built with
-          <a href="https://terminalcss.xyz/">Terminal.css</a>.
-        </p>
-      </footer>
+      <div class="back-to-top"><a href="#top">Back to top</a></div>
     </div>
   </body>
 </html>

@@ -4,12 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#222222" />
-    <title>Blog — Hunter Liles</title>
+    <title>Blog</title>
     <meta
       name="description"
       content="Short technical write-ups on things I’ve learned or discovered in class or while working on projects."
     />
-    <meta property="og:title" content="Blog — Hunter Liles" />
+    <meta property="og:title" content="Blog" />
     <meta
       property="og:description"
       content="Short technical write-ups on things I’ve learned or discovered in class or while working on projects."
@@ -20,80 +20,57 @@
     <meta property="og:site_name" content="Hunter Liles" />
     <meta
       property="og:image"
-      content="https://hunter-liles.com/assets/images/headshot.webp"
+      content="https://hunter-liles.com/images/headshot.webp"
     />
     <meta property="og:image:width" content="720" />
     <meta property="og:image:height" content="480" />
     <meta property="og:image:alt" content="Hunter Liles" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/vendor/terminal-0.7.5.min.css" />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="stylesheet" href="assets/css/blog.css" />
-    <script src="assets/js/blog.js" defer></script>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="css/terminal-0.7.5.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/blog.css" />
   </head>
   <body class="terminal">
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="container">
-      <header class="terminal-nav site-header">
-        <a
-          class="wordmark"
-          href="index.html#top"
-          aria-label="hl — Hunter Liles, back to home"
-          >hl<span aria-hidden="true">_</span></a
-        >
-        <nav class="terminal-menu" aria-label="Main navigation">
+      <header id="top" class="terminal-nav site-header">
+        <div id="contact" class="header-contact">
+          <a href="mailto:contact@hunter-liles.com">contact@hunter-liles.com</a>
+          <span class="small muted">
+            Built with <a href="https://terminalcss.xyz/">Terminal.css</a>
+          </span>
+        </div>
+        <nav class="terminal-menu">
           <ul>
+            <li><a href="index.html">Home</a></li>
             <li><a href="index.html#work">Work</a></li>
             <li><a href="index.html#experience">Experience</a></li>
-            <li><a href="blog.html" aria-current="page">Blog</a></li>
+            <li><a href="blog.html">Blog</a></li>
             <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
           </ul>
         </nav>
       </header>
-      <main id="main">
-        <section class="intro" id="top" aria-labelledby="identity">
-          <p class="eyebrow">NOTES / WRITE-UPS</p>
-          <h1 id="identity">Blog<span class="accent">.</span></h1>
-          <p class="positioning">
-            Short technical write-ups on things I have recently learned,
-            discovered, or taught.
-          </p>
-        </section>
-
-        <section id="posts" class="section" aria-labelledby="posts-heading">
-          <div class="section-heading">
-            <h2 id="posts-heading">
-              <span class="section-index">01 /</span> Write-ups
-            </h2>
-            <span class="muted small">NEWEST FIRST</span>
-          </div>
-
-          <p id="writing-status" role="status">Loading posts…</p>
-          <div class="writing-list" id="writing-list" aria-busy="true"></div>
-          <noscript><p>Enable JavaScript to view the post list.</p></noscript>
-        </section>
-      </main>
-      <footer id="contact" class="site-footer">
+      <main id="main" class="blog-page">
+        <h1>Blog</h1>
         <div>
-          <p class="eyebrow">LET’S TALK</p>
-          <h2>Have an interesting problem?</h2>
-          <a class="email-link" href="mailto:contact@hunter-liles.com"
-            >contact@hunter-liles.com <span aria-hidden="true">↗</span></a
-          >
+          <!-- posts:start -->
+          <article class="writing-card">
+            <p class="writing-meta">
+              <time datetime="2026-09-21">September 21, 2026</time>
+            </p>
+            <div>
+              <h2>
+                <a href="blog/framebuffers.html">What Are Framebuffers?</a>
+              </h2>
+              <p class="writing-excerpt">Exploring what a framebuffer is</p>
+              <p class="technologies">Computer Graphics</p>
+            </div>
+          </article>
+          <!-- posts:end -->
         </div>
-        <div class="footer-links">
-          <a href="https://github.com/HunterLiles">GitHub ↗</a
-          ><a href="https://www.linkedin.com/in/hunter-liles/">LinkedIn ↗</a
-          ><a href="assets/documents/resume.pdf">Resume ↗</a
-          ><a href="index.html#top">Home</a>
-        </div>
-        <p class="small muted footer-note">
-          Hunter Liles · Built with
-          <a href="https://terminalcss.xyz/">Terminal.css</a>.
-        </p>
-      </footer>
+      </main>
+      <div class="back-to-top"><a href="#top">Back to top</a></div>
     </div>
   </body>
 </html>

@@ -3,8 +3,8 @@ async function main() {
   const gl = canvas.getContext("webgl2", { alpha: false });
 
   // splitting up the glsl file into fragment and vertex
-  const source = await fetch("assets/shaders/background-shader.glsl").then(
-    (r) => r.text(),
+  const source = await fetch("shaders/background-shader.glsl").then((r) =>
+    r.text(),
   );
 
   const code = document.querySelector("#shader-source");
@@ -55,17 +55,6 @@ async function main() {
   gl.bindVertexArray(gl.createVertexArray());
 
   const timeLoc = gl.getUniformLocation(program, "u_time");
-  const resLoc = gl.getUniformLocation(program, "u_resolution");
-  const mouseLoc = gl.getUniformLocation(program, "u_mouse");
-
-  // place cursor outside of the screen initially;
-  let mouseX = -10000;
-  let mouseY = -10000;
-
-  window.addEventListener("pointermove", (event) => {
-    mouseX = event.clientX;
-    mouseY = canvas.height - event.clientY;
-  });
 
   function render(time) {
     const width = canvas.clientWidth;
@@ -79,8 +68,6 @@ async function main() {
     }
 
     gl.uniform1f(timeLoc, time * 0.001);
-    gl.uniform2f(resLoc, canvas.width, canvas.height);
-    gl.uniform2f(mouseLoc, mouseX, mouseY);
 
     gl.drawArrays(gl.TRIANGLES, 0, 3);
 
