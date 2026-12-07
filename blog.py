@@ -71,7 +71,8 @@ def update_list(path, posts, heading):
 def main():
     posts = [read_post(path) for path in sorted((BLOG / "posts").glob("*.md"))]
     posts.sort(key=lambda post: post["date"], reverse=True)
-    template = Template((BLOG / "_post.html").read_text())
+    template_path = BLOG / "post_main.html"
+    template = Template(template_path.read_text())
     pages = {
         ROOT / "index.html": update_list(ROOT / "index.html", posts[:3], "h3"),
         ROOT / "blog.html": update_list(ROOT / "blog.html", posts, "h2"),
@@ -89,6 +90,7 @@ def main():
     for path in BLOG.glob("*.html"):
         if (
             path not in pages
+            and path != template_path
             and not path.name.startswith("_")
             and GENERATED in path.read_text()
         ):

@@ -7,11 +7,6 @@ async function main() {
     r.text(),
   );
 
-  const code = document.querySelector("#shader-source");
-  if (code) {
-    code.textContent = source;
-  }
-
   const [vertex, fragment] = source.split("// @fragment");
 
   const vertexSource = vertex.replace("// @vertex", "").trim();
