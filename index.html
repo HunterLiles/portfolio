@@ -43,8 +43,8 @@
             <h1 id="identity">Hunter Liles</h1>
             <p class="degree">
               B.S. Computer Science, General Concentration<br />
-              B.S. Mathematical Sciences, Computational Sciences Concentration<br /><span
-                class="muted"
+              B.S. Mathematical Sciences, Computational Sciences
+              Concentration<br /><span class="muted"
                 >McNeese State University</span
               >
             </p>
@@ -60,8 +60,8 @@
             <h2>About my work</h2>
             <p class="muted">
               I'm a Computer Science and Mathematical Sciences student at
-              McNeese State University. My primary interests are
-              computer graphics, systems programming, and applied mathematics.
+              McNeese State University. My primary interests are computer
+              graphics, systems programming, and applied mathematics.
             </p>
             <p class="muted">
               I enjoy working on difficult problems, understanding things from
@@ -101,10 +101,10 @@
                 <figcaption>Gyroid torus · flat lighting.</figcaption>
               </figure>
               <p>
-                As an undergraduate researcher, I build the C++ application
-                and controls for a custom SDF rendering engine in OpenGL and
-                GLSL, working alongside another undergraduate researcher who
-                writes most of the shaders.
+                As an undergraduate researcher, I build the C++ application and
+                controls for a custom SDF rendering engine in Vulkan and Slang,
+                working alongside another undergraduate researcher who writes
+                most of the shaders.
               </p>
               <ul class="evidence">
                 <li>
@@ -121,11 +121,16 @@
                   we go.
                 </li>
                 <li>
+                  Moving the engine over to Vulkan and Slang, and replacing the
+                  settings GUI with a terminal UI for engine and shader
+                  settings.
+                </li>
+                <li>
                   The screenshots show different fractals or infinitely
                   repeating geometry created through trigonometric functions.
                 </li>
               </ul>
-              <p class="technologies">C++ / OpenGL / GLSL / SDFs</p>
+              <p class="technologies">C++ / Vulkan / Slang / SDFs</p>
               <a
                 class="project-link"
                 href="https://github.com/daneboyd20001/SRPLightingEngine"
@@ -185,9 +190,9 @@
               </div>
               <h3 id="fittrack-heading">FitTrack</h3>
               <p class="project-summary">
-                A full-stack fitness tracker and workout planner developed by
-                a team of three undergraduates for CSCI 426 (Web Programming)
-                at McNeese State University.
+                A full-stack fitness tracker and workout planner developed by a
+                team of three undergraduates for CSCI 426 (Web Programming) at
+                McNeese State University.
               </p>
               <figure class="project-media">
                 <a href="images/fittrack-background.gif">
@@ -201,14 +206,14 @@
                   />
                 </a>
                 <figcaption>
-                  Homepage with animated GLSL contour lines (composited capture).
+                  Homepage with animated GLSL contour lines.
                 </figcaption>
               </figure>
               <p>
-                I built the workout interface and its PHP backend, while
-                my teammates developed account management, hosting, and
-                fitness goal tracking. I worked on the shared CSS and
-                navigation to keep our independently developed pages consistent.
+                I built the workout interface and its PHP backend, while my
+                teammates developed account management, hosting, and fitness
+                goal tracking. I worked on the shared CSS and navigation to keep
+                our independently developed pages consistent.
               </p>
               <ul class="evidence">
                 <li>
@@ -225,9 +230,9 @@
                   from procedural noise and fades them around the cursor.
                 </li>
                 <li>
-                  Designed the plans page and shared header and footer.
-                  The signed-in homepage scored 100/100 in Lighthouse's
-                  automated accessibility audit on desktop and mobile.
+                  Designed the plans page and shared header and footer. The
+                  signed-in homepage scored 100/100 in Lighthouse's automated
+                  accessibility audit on desktop and mobile.
                 </li>
               </ul>
               <p class="technologies">
@@ -236,6 +241,55 @@
               <a
                 class="project-link"
                 href="https://github.com/pratikshyaparajuli18-ctrl/FitTrack"
+                >Repo link</a
+              >
+            </article>
+            <article>
+              <div class="project-heading">
+                <span class="status">Personal project</span>
+              </div>
+              <h3 id="job-search-heading">Job Search Dashboard</h3>
+              <p class="project-summary">
+                A personal dashboard that collects internship and
+                student-friendly job postings, then filters and ranks them with
+                small machine-learning models running on the CPU.
+              </p>
+              <figure class="project-media">
+                <img
+                  src="images/submitted.webp"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Job Search Dashboard showing submitted job applications in a terminal-styled interface."
+                />
+                <figcaption>Submitted applications view.</figcaption>
+              </figure>
+              <p>
+                A Rust backend checks employer job boards on a schedule,
+                verifies individual postings, and filters and ranks them with
+                eligibility rules and two small models, while a terminal-styled
+                frontend tracks what I have applied to.
+              </p>
+              <ul class="evidence">
+                <li>
+                  Runs all-MiniLM-L6-v2 and FLAN-T5 Base on the CPU with Candle,
+                  so embedding and ranking need no external inference service.
+                </li>
+                <li>
+                  Stores postings, dismissals, and submitted applications in
+                  SQLite, with a scheduled crawl that re-checks employer boards
+                  daily.
+                </li>
+                <li>
+                  Builds the interface with HTML, CSS, and JavaScript on
+                  Terminal.css to match the rest of my projects.
+                </li>
+              </ul>
+              <p class="technologies">
+                Rust / SQLite / Candle / HTML / CSS / JavaScript
+              </p>
+              <a
+                class="project-link"
+                href="https://github.com/HunterLiles/job-search"
                 >Repo link</a
               >
             </article>
@@ -315,7 +369,9 @@
               </div>
               <div>
                 <dt>Tools</dt>
-                <dd>OpenGL, Vulkan, Raymarching, Git, Linux, LaTeX, Databases</dd>
+                <dd>
+                  OpenGL, Vulkan, Raymarching, Git, Linux, LaTeX, Databases
+                </dd>
               </div>
             </dl>
           </div>
