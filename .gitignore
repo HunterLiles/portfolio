@@ -16,9 +16,6 @@
 Thumbs.db
 
 # Local caches and temporary/build output.
-__pycache__/
-*.py[cod]
-.venv/
 node_modules/
 .cache/
 /tmp/

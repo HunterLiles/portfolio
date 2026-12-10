@@ -200,78 +200,6 @@ summary {
   display: block;
   width: min(100%, 460px);
 }
-.blog-page,
-.post-page {
-  max-width: 780px;
-  margin: 0 auto;
-  padding: 48px 0 72px;
-}
-.blog-page h1,
-.post-header h1 {
-  padding: 0;
-}
-.blog-page h1 {
-  margin-bottom: 24px;
-}
-.writing-card {
-  display: grid;
-  grid-template-columns: 155px minmax(0, 1fr);
-  gap: 20px;
-  padding: 20px 0;
-}
-.writing-card h2,
-.writing-card h3,
-.writing-excerpt {
-  margin: 0 0 6px;
-}
-.writing-meta,
-.writing-card .technologies {
-  margin: 0;
-}
-#writing .writing-card:first-child {
-  padding-top: 0;
-}
-.post-header {
-  margin: 24px 0 32px;
-  padding-bottom: 20px;
-}
-.post-header h1 {
-  margin-bottom: 12px;
-}
-.prose {
-  overflow-wrap: break-word;
-}
-.prose p {
-  margin-bottom: 1.4em;
-}
-.prose h2,
-.prose h3 {
-  margin: 1.6em 0 0.7em;
-}
-.prose ul,
-.prose ol {
-  padding-left: 1.3em;
-}
-.prose li + li {
-  margin-top: 6px;
-}
-.prose pre {
-  padding: 16px;
-  white-space: pre;
-  overflow: auto;
-  overflow-wrap: normal;
-  word-break: normal;
-}
-.prose pre > code {
-  display: block;
-  overflow: visible;
-}
-.prose table,
-.prose .katex-display {
-  display: block;
-  max-width: 100%;
-  overflow-x: auto;
-}
 @media (max-width: 800px) {
   .intro,
   .about-grid {
@@ -333,13 +261,5 @@ summary {
   .skills > div {
     grid-template-columns: 85px minmax(0, 1fr);
     gap: 12px;
-  }
-  .blog-page,
-  .post-page {
-    padding: 32px 0 48px;
-  }
-  .writing-card {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 6px;
   }
 }

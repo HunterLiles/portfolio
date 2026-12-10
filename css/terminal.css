@@ -922,7 +922,6 @@ summary:focus-visible {
 .technologies,
 .status,
 .organization,
-.writing-meta,
 .skills dt {
   color: var(--secondary-color);
 }
@@ -946,9 +945,7 @@ figure > figcaption {
   content: " ]";
 }
 .project-link,
-.back-link,
 .organization,
-.writing-meta,
 summary {
   font-size: 13px;
 }
@@ -965,14 +962,7 @@ summary {
   letter-spacing: -0.065em;
   line-height: 1.1;
 }
-.terminal .blog-page h1,
-.terminal .post-header h1 {
-  font-size: clamp(28px, 4.5vw, 42px);
-  letter-spacing: -0.04em;
-  line-height: 1.2;
-}
-.terminal h3,
-.terminal .writing-card h2 {
+.terminal h3 {
   font-size: 18px;
   line-height: 1.4;
 }
@@ -980,21 +970,8 @@ summary {
   font-size: 26px;
   letter-spacing: -0.04em;
 }
-.prose {
-  font-size: 16px;
-  line-height: 1.85;
-}
-.terminal .prose h2 {
-  font-size: 21px;
-  line-height: 1.4;
-}
-.terminal .prose strong,
-.terminal .prose em {
-  font-size: inherit;
-}
 .site-header,
-.section-heading,
-.post-header {
+.section-heading {
   border-bottom: 1px solid var(--rule-color);
 }
 .project-media img {
@@ -1002,15 +979,6 @@ summary {
 }
 .project-grid {
   border-top: 1px dashed var(--rule-color);
-}
-.writing-card {
-  border-top: 1px solid var(--rule-color);
-}
-.writing-card:last-child {
-  border-bottom: 1px solid var(--rule-color);
-}
-#writing .writing-card:first-child {
-  border-top: 0;
 }
 @media (max-width: 600px) {
   .experience-row > p {

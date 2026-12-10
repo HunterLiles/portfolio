@@ -33,7 +33,6 @@
           <ul>
             <li><a href="#work">Work</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="blog.html">Blog</a></li>
             <li><a href="#about">About</a></li>
           </ul>
         </nav>
@@ -79,49 +78,16 @@
               <span class="section-index">01 /</span> Projects
             </h2>
           </div>
-          <article class="featured">
-            <div class="project-heading">
-              <span class="status">In progress</span>
-            </div>
-            <h3 id="sdf-heading">Signed Distance Field Research</h3>
-            <p class="project-summary">
-              Exploring the benefits and limitations of rendering geometry
-              defined by distance functions.
-            </p>
-            <div class="featured-grid">
-              <div>
-                <p>
-                  As an undergraduate researcher, I build the C++ application
-                  and controls for a custom SDF rendering engine in OpenGL and
-                  GLSL, working alongside another undergraduate researcher who
-                  writes most of the shaders.
-                </p>
-                <ul class="evidence">
-                  <li>
-                    Wrote the quaternion math behind camera rotation, plus the
-                    controls for ray travel distance and surface-hit tolerance.
-                  </li>
-                  <li>
-                    Pass a scene ID from CPU to GPU to switch between SDF
-                    functions, and added shader hot reload by comparing saved
-                    files against a cached version.
-                  </li>
-                  <li>
-                    Built in FPS and frame-time counters to help test changes as
-                    we go.
-                  </li>
-                  <li>
-                    The screenshots show different fractals or infinitely
-                    repeating geometry created through trigonometric functions.
-                  </li>
-                </ul>
-                <p class="technologies">C++ / OpenGL / GLSL / SDFs</p>
-                <a
-                  class="project-link"
-                  href="https://github.com/daneboyd20001/SRPLightingEngine"
-                  >Explore the shared research repository</a
-                >
+          <div class="project-grid">
+            <article>
+              <div class="project-heading">
+                <span class="status">In progress</span>
               </div>
+              <h3 id="sdf-heading">Signed Distance Field Research</h3>
+              <p class="project-summary">
+                Exploring the benefits and limitations of rendering geometry
+                defined by distance functions.
+              </p>
               <figure class="project-media">
                 <a href="images/sdf-gyroid.webp"
                   ><img
@@ -134,69 +100,36 @@
                 /></a>
                 <figcaption>Gyroid torus · flat lighting.</figcaption>
               </figure>
-            </div>
-            <details class="more-evidence">
-              <summary>View another render</summary>
-              <figure>
-                <img
-                  src="images/sdf-surface.webp"
-                  width="1273"
-                  height="699"
-                  loading="lazy"
-                  decoding="async"
-                  alt="Repeating undulating SDF surface with visible dark artifacts."
-                />
-                <figcaption>
-                  Repeating-surface experiment. Visible artifacts are part of
-                  the result.
-                </figcaption>
-              </figure>
-            </details>
-          </article>
-
-          <div class="project-grid">
-            <article>
-              <div class="project-heading">
-                <span class="status">In progress</span>
-              </div>
-              <h3 id="blossom-heading">Blossom</h3>
-              <p class="project-summary">
-                An experimental 3D game engine written in C++ and GLSL using
-                Vulkan, GLFW, Dear ImGui, and a custom math library. It renders
-                separate scene and game views with interactive camera and editor
-                controls.
+              <p>
+                As an undergraduate researcher, I build the C++ application
+                and controls for a custom SDF rendering engine in OpenGL and
+                GLSL, working alongside another undergraduate researcher who
+                writes most of the shaders.
               </p>
-              <figure class="project-media">
-                <img
-                  src="images/blossom-scene-view.webp"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                  decoding="async"
-                  alt="Blossom scene view showing a pink cube on a perspective grid beside camera, lighting, transform, and shader controls."
-                />
-                <figcaption>
-                  Vulkan scene view with a cube, grid, and editor controls.
-                </figcaption>
-              </figure>
               <ul class="evidence">
                 <li>
-                  Separate scene and game views, with a scene grid and animated
-                  cube.
+                  Wrote the quaternion math behind camera rotation, plus the
+                  controls for ray travel distance and surface-hit tolerance.
                 </li>
                 <li>
-                  Camera controls, cube inspection and position editing, and
-                  adjustable ambient lighting.
+                  Pass a scene ID from CPU to GPU to switch between SDF
+                  functions, and added shader hot reload by comparing saved
+                  files against a cached version.
                 </li>
-                <li>Shader reloading while the engine is running.</li>
+                <li>
+                  Built in FPS and frame-time counters to help test changes as
+                  we go.
+                </li>
+                <li>
+                  The screenshots show different fractals or infinitely
+                  repeating geometry created through trigonometric functions.
+                </li>
               </ul>
-              <p class="technologies">
-                C++ / GLSL / Vulkan / GLFW / Dear ImGui / Custom math
-              </p>
+              <p class="technologies">C++ / OpenGL / GLSL / SDFs</p>
               <a
                 class="project-link"
-                href="https://github.com/HunterLiles/blossom/tree/Vulkan"
-                >Explore the Blossom repository</a
+                href="https://github.com/daneboyd20001/SRPLightingEngine"
+                >Repo link</a
               >
             </article>
             <article>
@@ -243,41 +176,76 @@
               <a
                 class="project-link"
                 href="https://github.com/HunterLiles/terminal-renderer"
-                >Explore the repository</a
+                >Repo link</a
+              >
+            </article>
+            <article>
+              <div class="project-heading">
+                <span class="status">Team project · Fall 2026</span>
+              </div>
+              <h3 id="fittrack-heading">FitTrack</h3>
+              <p class="project-summary">
+                A full-stack fitness tracker and workout planner developed by
+                a team of three undergraduates for CSCI 426 (Web Programming)
+                at McNeese State University.
+              </p>
+              <figure class="project-media">
+                <a href="images/fittrack-background.gif">
+                  <img
+                    src="images/fittrack-background.gif"
+                    width="960"
+                    height="780"
+                    loading="lazy"
+                    decoding="async"
+                    alt="FitTrack homepage with an animated procedural contour background."
+                  />
+                </a>
+                <figcaption>
+                  Homepage with animated GLSL contour lines (composited capture).
+                </figcaption>
+              </figure>
+              <p>
+                I built the workout interface and its PHP backend, while
+                my teammates developed account management, hosting, and
+                fitness goal tracking. I worked on the shared CSS and
+                navigation to keep our independently developed pages consistent.
+              </p>
+              <ul class="evidence">
+                <li>
+                  Built a searchable exercise catalog with animated WebP
+                  previews, preset routines, and custom workout creation.
+                </li>
+                <li>
+                  Implemented workout logging and history using PHP and
+                  PostgreSQL, storing each user's routines, completion dates,
+                  and notes under their account.
+                </li>
+                <li>
+                  Wrote a WebGL shader that generates animated contour lines
+                  from procedural noise and fades them around the cursor.
+                </li>
+                <li>
+                  Designed the plans page and shared header and footer.
+                  The signed-in homepage scored 100/100 in Lighthouse's
+                  automated accessibility audit on desktop and mobile.
+                </li>
+              </ul>
+              <p class="technologies">
+                HTML / CSS / JavaScript / PHP / PostgreSQL / WebGL / GLSL
+              </p>
+              <a
+                class="project-link"
+                href="https://github.com/pratikshyaparajuli18-ctrl/FitTrack"
+                >Repo link</a
               >
             </article>
           </div>
         </section>
 
-        <section id="writing" class="section">
-          <div class="section-heading">
-            <h2 id="writing-heading">
-              <span class="section-index">02 /</span> Recent posts
-            </h2>
-          </div>
-          <div>
-            <!-- posts:start -->
-            <article class="writing-card">
-              <p class="writing-meta">
-                <time datetime="2026-09-21">September 21, 2026</time>
-              </p>
-              <div>
-                <h3>
-                  <a href="blog/framebuffers.html">What Are Framebuffers?</a>
-                </h3>
-                <p class="writing-excerpt">Exploring what a framebuffer is</p>
-                <p class="technologies">Computer Graphics</p>
-              </div>
-            </article>
-            <!-- posts:end -->
-          </div>
-          <a class="project-link" href="blog.html">View all posts</a>
-        </section>
-
         <section id="experience" class="section">
           <div class="section-heading">
             <h2 id="experience-heading">
-              <span class="section-index">03 /</span> Research &amp; experience
+              <span class="section-index">02 /</span> Research &amp; experience
             </h2>
           </div>
           <div>
@@ -325,7 +293,7 @@
         <section class="section">
           <div class="section-heading">
             <h2 id="education-heading">
-              <span class="section-index">04 /</span> Education &amp; technical
+              <span class="section-index">03 /</span> Education &amp; technical
               skills
             </h2>
           </div>
