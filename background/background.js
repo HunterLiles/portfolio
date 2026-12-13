@@ -3,7 +3,7 @@ async function main() {
   const gl = canvas.getContext("webgl2", { alpha: false });
 
   // splitting up the glsl file into fragment and vertex
-  const source = await fetch("shaders/background-shader.glsl").then((r) =>
+  const source = await fetch("background/background.glsl").then((r) =>
     r.text(),
   );
 
