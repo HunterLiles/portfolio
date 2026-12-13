@@ -10,8 +10,4 @@ The site is built with HTML, CSS, JavaScript, and GLSL, using [Terminal.css](htt
 
 ### Portfolio
 
-![Portfolio homepage](images/portfolio.png)
-
-### Blog
-
-![Technical blog](images/blog.png)
+![Portfolio preview](images/portfolio.gif)
