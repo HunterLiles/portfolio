@@ -6,8 +6,4 @@ My personal portfolio and CV website, focused on computer graphics, systems prog
 
 The site is built with HTML, CSS, JavaScript, and GLSL, using [Terminal.css](https://terminalcss.xyz/) for styling. The animated ASCII background is rendered with WebGL 2 and a custom GLSL shader.
 
-## Screenshots
-
-### Portfolio
-
 ![Portfolio preview](images/portfolio.gif)
