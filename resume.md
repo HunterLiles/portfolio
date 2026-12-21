@@ -4,9 +4,9 @@ output: pdf_document
 urlcolor: MidnightBlue
 ---
 
-# Hunter Liles
+# \centering Hunter Liles
 
-(337)358-0667 | [hunter@hunter-liles.com](hunter@hunter-liles.com) | [GitHub](https://github.com/HunterLiles) | [LinkedIn](https://www.linkedin.com/in/hunter-liles/) | [hunter-liles.com](https://hunter-liles.com) | Iowa, LA
+\hfill (337)358-0667 | [hunter@hunter-liles.com](hunter@hunter-liles.com) | [GitHub](https://github.com/HunterLiles) | [LinkedIn](https://www.linkedin.com/in/hunter-liles/) | [hunter-liles.com](https://hunter-liles.com) | Iowa, LA \hfill\null
 
 ---
 
