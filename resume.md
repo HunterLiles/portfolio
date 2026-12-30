@@ -10,6 +10,13 @@ urlcolor: MidnightBlue
 
 ---
 
+## About Me
+
+I'm a Computer Science and Mathematical Sciences student at McNeese State University. My primary interests are computer
+graphics, systems programming, and applied mathematics. I take pride in my work and believe that the best way to demonstrate what I know is through what I build.
+
+---
+
 ## Education
 
 ### McNeese State University \hfill _Expected May 2028_
@@ -21,21 +28,19 @@ urlcolor: MidnightBlue
 
 ## Experience
 
-### _Undergraduate Researcher_
+### _Undergraduate Researcher_ | [SDF Engine Repo](https://github.com/daneboyd20001/SRPLightingEngine)
 
 McNeese State University \hfill Dec 2025 - Current
 
-- Wrote a Vulkan compute graphics engine in C/C++ to render Signed Distance Fields (SDFs) and learn how they work
+- Developed a Vulkan compute graphics engine in C/C++ for render Signed Distance Fields (SDFs)
 - Find ways to optimize and better use SDFs
-- Work with another undergraduate student under the leadership of Dr. Lavergne in the Computer Science Department at McNeese State University.
-
-  [SDF Engine Repo](https://github.com/daneboyd20001/SRPLightingEngine)
+- Work with another undergraduate student under the supervision of Dr. Lavergne.
 
 ### _Math & Science Tutor_
 
 MAST Department \hfill Aug 2026 - Current
 
-- Work with students at McNeese State with Mathematics (through Calculus 3), computer science, and physics to help them learn and understand them better.
+- Tutor McNeese students in mathematics (through Calculus 3), physics, and computer science.
 
 ---
 
