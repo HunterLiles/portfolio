@@ -8,8 +8,6 @@ urlcolor: MidnightBlue
 
 \hfill (337)358-0667 | [hunter@hunter-liles.com](hunter@hunter-liles.com) | [GitHub](https://github.com/HunterLiles) | [LinkedIn](https://www.linkedin.com/in/hunter-liles/) | [hunter-liles.com](https://hunter-liles.com) | Iowa, LA \hfill\null
 
----
-
 ## About Me
 
 I'm a Computer Science and Mathematical Sciences student at McNeese State University. My primary interests are computer
